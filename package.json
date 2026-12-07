@@ -21,7 +21,7 @@
     "url": "git+https://github.com/jasonkuhrt/github-to-msgvault.git"
   },
   "bin": {
-    "github-to-msgvault": "./src/bin/github-to-msgvault.ts"
+    "github-to-msgvault": "src/bin/github-to-msgvault.ts"
   },
   "files": [
     "src",
