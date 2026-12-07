@@ -1,0 +1,58 @@
+{
+  "name": "@jasonkuhrt/github-to-msgvault",
+  "version": "0.0.0",
+  "description": "Archives GitHub notification threads into a local msgvault through its message-import endpoint.",
+  "keywords": [
+    "archive",
+    "bun",
+    "cli",
+    "effect",
+    "github",
+    "msgvault",
+    "notifications"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Jason Kuhrt",
+    "url": "https://kuhrt.me"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jasonkuhrt/github-to-msgvault.git"
+  },
+  "bin": {
+    "github-to-msgvault": "./src/bin/github-to-msgvault.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "scripts": {
+    "check": "bun run check:format && bun run check:lint && bun run check:types && bun run test",
+    "check:format": "oxfmt --check",
+    "check:lint": "oxlint",
+    "check:types": "tsrs --noEmit --fast",
+    "fix": "bun run fix:format && bun run fix:lint",
+    "fix:format": "oxfmt",
+    "fix:lint": "oxlint --fix-dangerously",
+    "prepare": "effect-tsgo patch --typescript=false --tsrs",
+    "test": "bun test tests"
+  },
+  "dependencies": {
+    "@effect/platform-bun": "4.1.7",
+    "effect": "4.1.7"
+  },
+  "devDependencies": {
+    "@effect/tsgo": "0.67.5",
+    "@jasonkuhrt/config-presets": "0.1.1",
+    "@types/bun": "1.4.4",
+    "oxfmt": "0.77.0",
+    "oxlint": "1.92.0",
+    "tsrs": "0.23.0-ts7.1.0-beta"
+  },
+  "engines": {
+    "bun": ">=1.4"
+  }
+}

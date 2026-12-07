@@ -1,0 +1,4 @@
+{
+  "extends": "@jasonkuhrt/config-presets/tsconfig",
+  "include": ["src", "tests", "oxlint.config.ts", "oxfmt.config.ts"]
+}
