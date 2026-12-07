@@ -1,6 +1,6 @@
 {
   "name": "@jasonkuhrt/github-to-msgvault",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Archives GitHub notification threads into a local msgvault through its message-import endpoint.",
   "keywords": [
     "archive",
